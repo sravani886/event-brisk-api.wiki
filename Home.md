@@ -10,3 +10,6 @@ Here you can see the prototype for our Event Brisk web app
 
 
 
+User Registration Page
+![image](https://user-images.githubusercontent.com/118576399/202833191-a7df2f6a-3308-44d6-8e4c-7da3dc29dc6b.png)
+
